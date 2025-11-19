@@ -1,0 +1,49 @@
+PPU_CTRL        = $2000
+PPU_MASK        = $2001
+PPU_STATUS      = $2002
+PPU_OAM_ADDR    = $2003
+PPU_OAM_DMA     = $4014
+PPU_SCROLL      = $2005
+PPU_ADDR        = $2006
+PPU_DATA        = $2007
+
+OAM_BUF         = $0200
+PAL_BUF         = $03F0
+PAL_UPDATE      = $00
+PAL_BG_PTR      = $00
+PPU_MASK_VAR    = $00
+
+; --- Additional NESlib symbols ---
+
+VRAM_UPDATE     = $00
+NAME_UPD_ENABLE = $00
+NAME_UPD_ADR    = $00
+PAL_SPR_PTR     = $00
+PPU_CTRL_VAR    = $00
+PPU_CTRL_VAR1   = $00
+SCROLL_X        = $00
+SCROLL_Y        = $00
+SCROLL_X1       = $00
+SCRX            = $00
+SCRY            = $00
+PAD_BUF         = $10
+PAD_STATE       = $01
+PAD_STATEP      = $02
+PAD_STATET      = $03
+CTRL_PORT1      = $4016
+RAND_SEED       = $00
+TEMP            = $00
+PTR             = $00
+LEN             = $00
+RLE_HIGH        = $00
+RLE_LOW         = $00
+RLE_TAG         = $00
+RLE_BYTE        = $00
+FRAME_CNT1      = $00
+FRAME_CNT2      = $00
+NTSC_MODE       = $00
+SRC             = $00
+DST             = $00
+popa = $00
+popax = $00
+sp = $00
